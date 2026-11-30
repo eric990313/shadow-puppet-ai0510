@@ -121,6 +121,7 @@ AI Shadow Puppet Character Generator
 <video
 id="resultVideo"
 controls
+autoplay
 loop
 playsinline
 preload="auto">
@@ -230,11 +231,19 @@ setTimeout(function(){
 
     video.load();
 
+    if(document.documentElement.requestFullscreen){
+
+        document.documentElement.requestFullscreen();
+
+    }
+
+    video.play();
+
     document.getElementById("loading")
     .innerHTML =
-    "✅ Video Ready<br>Press ▶ on the video player.";
+    "🎬 Now Playing";
 
-},3000);
+},1000);
 
 }
 
