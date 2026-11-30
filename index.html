@@ -122,11 +122,10 @@ AI Shadow Puppet Character Generator
 id="resultVideo"
 controls
 autoplay
-loop
 playsinline
 preload="auto">
 </video>
-
+    
 </div>
 
 <script>
@@ -231,9 +230,9 @@ setTimeout(function(){
 
     video.load();
 
-    if(document.documentElement.requestFullscreen){
+    if(video.requestFullscreen){
 
-        document.documentElement.requestFullscreen();
+        video.requestFullscreen();
 
     }
 
@@ -244,7 +243,6 @@ setTimeout(function(){
     "🎬 Now Playing";
 
 },1000);
-
 }
 
 </script>
